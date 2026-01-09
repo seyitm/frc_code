@@ -1,0 +1,49 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "start"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "c1"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "c2"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "c3"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "c4"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "c5"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}
